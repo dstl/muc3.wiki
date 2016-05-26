@@ -1,0 +1,1 @@
+See the Wikipedia [Semantic HTML](https://en.wikipedia.org/wiki/Semantic_HTML) page for an overview.
