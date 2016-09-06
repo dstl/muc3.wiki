@@ -1,0 +1,1 @@
+[RDFa](https://rdfa.info/) allows semantic markup of HTML pages to be extracted as RDF triples and linked to an OWL/RDF knowledge base.
