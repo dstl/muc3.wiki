@@ -1,0 +1,1 @@
+Each document in the corpus contains Dublin Core metadata elements. These have been collected as RDF triples to create a [corpus metadata document](http://dstl.github.io/muc3/metadata/documents.rdf) using the [DCMI schema] (http://dublincore.org/documents/2012/06/14/dcmi-terms/).
