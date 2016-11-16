@@ -1,0 +1,2 @@
+## Global Terrorism Database
+The [Global Terrorism Database (GTD)](https://www.start.umd.edu/gtd/) records terrorism events since 1970, so includes many of the events described in the corpus. See, [for example](https://www.start.umd.edu/gtd/search/Results.aspx?search=Extraditables&sa.x=48&sa.y=15), attacks attributed to the **The Extraditables**. The [GTD Cookbook](https://www.start.umd.edu/gtd/downloads/Codebook.pdf) describes the database, and has lots of interesting discussion about how the data is collected and interpreted. 
