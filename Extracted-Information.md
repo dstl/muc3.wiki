@@ -1,5 +1,5 @@
 ## Events
-These are [schema.org events](http://schema.org/event):
+These are [schema.org Actions](http://schema.org/Action):
 
 * [Bombing/Explosion](http://dstl.github.io/muc3/events/explosion.rdf)
 * [Kidnapping](http://dstl.github.io/muc3/events/kidnap.rdf)
