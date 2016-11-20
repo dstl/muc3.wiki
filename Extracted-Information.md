@@ -5,3 +5,9 @@ These are [schema.org Actions](http://schema.org/Action):
 * [Kidnapping](http://dstl.github.io/muc3/events/kidnap.rdf)
 
 Each event is a sentence extracted from the corpus. The URI is the document URL concatenated with the offset of the start of the sentence in the text. The text of the sentence itself is the the **description** property. The **name** property is an event category from [the GTD Cookbook](https://www.start.umd.edu/gtd/downloads/Codebook.pdf). An **rdfs:member** property links each event to its containing document.
+
+## Dates
+[Dates](http://dstl.github.io/muc3/events/dates.rdf) represented as the **startTime** property of a [schema.org Action](http://schema.org/Action). The URI for each Action is constructed from the document URL and sentence offset as above. These dates should therefore automatically link to the events extracted above if they come from the same sentence.
+
+## To do...
+It is desirable that information extracted by different processes at different times should be capable of being fused. This is achieved above (for events and dates) by making a sentence an Action in both cases, then fusing on the URI of the action (sentence). Is there a better way? Should there be an ontology for the document text (which would include a "sentence" type)?
