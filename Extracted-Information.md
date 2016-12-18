@@ -6,6 +6,11 @@ These are [schema.org Actions](http://schema.org/Action):
 
 Each event is a sentence extracted from the corpus. The URI is the document URL concatenated with the offset of the start of the sentence in the text. The text of the sentence itself is the the **description** property. The **name** property is an event category from [the GTD Cookbook](https://www.start.umd.edu/gtd/downloads/Codebook.pdf). An **rdfs:member** property links each event to its containing document.
 
+## Organizations
+These are [schema.org Organizations](http://schema.org/Organization), with **rdfs:member** properties linking each to documents in which the organization is mentioned:
+
+* [Drug Traffickers](http://dstl.github.io/muc3/organizations/drug-org.rdf) - Medellin Cartel, Cali Cartel, and The Extraditables.
+
 ## Dates
 [Dates](http://dstl.github.io/muc3/events/dates.rdf) represented as the **startTime** property of a [schema.org Action](http://schema.org/Action). The URI for each Action is constructed from the document URL and sentence offset as above. These dates should therefore automatically link to the events extracted above if they come from the same sentence.
 
