@@ -10,7 +10,7 @@ Each event is a sentence extracted from the corpus. The URI is the document URL 
 These are [schema.org Organizations](http://schema.org/Organization), with **rdfs:member** properties linking each to documents in which the organization is mentioned:
 
 * [Drug Traffickers](http://dstl.github.io/muc3/organizations/drug-org.rdf) - Medellin Cartel, Cali Cartel, and The Extraditables.
-* [CGSB](http://dstl.github.io/muc3/organizations/cgsb.rdf) - The [Simón Bolívar Guerrilla Coordinating Board](https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar_Guerrilla_Coordinating_Board) and its members.
+* [CNG](http://dstl.github.io/muc3/organizations/cgsb.rdf) - The [Simón Bolívar Guerrilla Coordinating Board](https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar_Guerrilla_Coordinating_Board) and its members.
 * [FMLN](http://dstl.github.io/muc3/organizations/fmln.rdf) - The [Farabundo Martí National Liberation Front](https://en.wikipedia.org/wiki/Farabundo_Mart%C3%AD_National_Liberation_Front).
 
 ## Dates and Times
