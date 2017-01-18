@@ -1,3 +1,4 @@
 You might be interested in...
 
 1. See the TREC MUC-4 ["system walkthrough example"](http://www.aclweb.org/anthology/M92-1047) for a worked example of the event extraction TREC were looking for from [TST2-MUC4-0048](http://dstl.github.io/muc3/tst2/TST2-MUC4-0048.xhtml).
+1. [SKOS eXtension for Labels (SKOS-XL)](http://www.w3.org/TR/skos-reference/#xl) - allows labels to be treated as first-order RDF resources.
