@@ -4,4 +4,4 @@ The [coverage location RDF](http://dstl.github.io/muc3/metadata/coverage-geo.rdf
 
 The [publisher RDF](http://dstl.github.io/muc3/metadata/publisher.rdf) links DC publisher fields to the publishing agency extracted from the header text.
 
-The [description RDF](http://dstl.github.io/muc3/metadata/publisher.rdf) is a first attempt at adding a DC description field. The assumption is that for news reports the first sentence of a document is essentially a summary. Where a description for a document exists, it consists of the text of the first sentence that follows the "[TEXT]" marker that indicates the end of the header information.
+The [description RDF](http://dstl.github.io/muc3/metadata/publisher.rdf) is a first attempt at adding a DC description field. The assumption is that for news reports the first sentence of a document is essentially a summary. Where a description for a document exists, it consists of the text of the first sentence that follows the "[TEXT]" marker (that indicates the end of the header information).
