@@ -4,7 +4,7 @@
 
 There is an **XHTML+RDFa** schema covering the embedding of RDFa markup in XHTML documents. This must be referenced in a _DOCTYPE_ declaration for the document to be valid XHTML. See the [RDFa demo](http://dstl.github.io/muc3/demo.html) page for an example of how to do this. The W3C [Markup Validation Service](https://validator.w3.org/) can be used to check the validity of HTML and XHTML.
 
-RDFa is expressed as attributes on XHTML elements, which may mean introducing new elements (that aren’t intended to be displayed) to add in extra relationships. To be valid XHTML+RDFa, these elements need to be from the set of “inline” elements in the XHTML standard – which means using (or misusing) the “object” element as the best candidate.
+RDFa is expressed as attributes on XHTML elements, which may mean introducing new elements (that aren’t intended to be displayed) to add in extra relationships. To be valid XHTML+RDFa, these elements need to be from the set of [“inline” elements in the XHTML standard](http://www.w3.org/2010/04/xhtml10-strict.html) – which means you can't use _meta_ or _link_ and are left with using (or misusing) the _object_ element as the best candidate.
 
 ## RDFa and KML
 
