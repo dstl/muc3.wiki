@@ -5,6 +5,7 @@ You might be interested in...
 
 ### Modelling information extraction
 1. [Lemon](https://www.w3.org/2016/05/ontolex/) (Lexical Model for Ontologies).
+1. [WordNet RDF](http://wordnet-rdf.princeton.edu/).
 1. [SKOS eXtension for Labels (SKOS-XL)](http://www.w3.org/TR/skos-reference/#xl) - allows labels to be treated as first-order RDF resources.
 
 ### Tools
