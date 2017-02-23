@@ -5,6 +5,7 @@ You might be interested in...
 
 ### Modelling information extraction
 1. [SKOS eXtension for Labels (SKOS-XL)](http://www.w3.org/TR/skos-reference/#xl) - allows labels to be treated as first-order RDF resources.
+1. [Lemon](https://www.w3.org/2016/05/ontolex/) (Lexical Model for Ontologies).
 
 ### Tools
 1. [Baleen](https://github.com/dstl/baleen) - Text Analytics in Java.
