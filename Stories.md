@@ -1,0 +1,1 @@
+There are lots of stories in the corpus that can be used to present small, self-contained examples of information extraction. Some of these are picked out [here](http://dstl.github.io/muc3/stories.html).
