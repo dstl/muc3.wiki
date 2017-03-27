@@ -1,4 +1,4 @@
-[RDFa](https://rdfa.info/) allows semantic markup of HTML pages to be extracted as RDF triples and linked to an OWL/RDF knowledge base. See an example of how this might be used with the MUC-3 corpus [here](http://dstl.github.io/muc3/demo.html).
+[RDFa](https://rdfa.info/) allows semantic markup of HTML pages to be extracted as RDF triples and linked to an OWL/RDF knowledge base. See an example of how this might be used with the MUC-3 corpus [here](http://dstl.github.io/muc3/rdfa.html).
 
 ## RDFa and XHTML
 
