@@ -12,7 +12,7 @@ You might be interested in...
 
 ### Tools
 1. [Baleen](https://github.com/dstl/baleen) - Text Analytics in Java.
-1. [Gaffer](https://github.com/gchq/Gaffer) - A large-scale entity and relation database.
 1. [Dover](https://github.com/peterrodgers/dover) - Fast graph analytics in Java.
+1. [Gaffer](https://github.com/gchq/Gaffer) - A large-scale entity and relation database.
 1. [ITA Controlled English](https://github.com/ce-store/ce-store) - Building and manipulating semantic models using a language easily understood by people as well as machines.
 1. [brat rapid annotation tool](http://brat.nlplab.org/index.html)
