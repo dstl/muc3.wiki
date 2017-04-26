@@ -6,6 +6,7 @@ You might be interested in...
 ### Modelling information extraction
 1. [Lemon](https://www.w3.org/2016/05/ontolex/) (Lexical Model for Ontologies).
 1. [WordNet RDF](http://wordnet-rdf.princeton.edu/) - The RDF version of WordNet.
+1. [ConceptNet](http://conceptnet.io/)- An open, multilingual knowledge graph.
 1. [SKOS](http://www.w3.org/TR/skos-reference), and [SKOS eXtension for Labels (SKOS-XL)](http://www.w3.org/TR/skos-reference/#xl) - which allows labels to be treated as first-order RDF resources.
 1. [Simple Event Model (SEM)](http://semanticweb.cs.vu.nl/2009/11/sem/).
 
