@@ -1,0 +1,2 @@
+# Named Entity lists
+The **lists** folder (in the master branch) contains files of named entities that might be useful in Natural Language Prcessing (NLP). These are plain text files, one entity per line, with each entry being the surface form as seen in one or more documents in the corpus.
