@@ -11,7 +11,7 @@ RDFa is expressed as attributes on XHTML elements, which may mean introducing a 
 You can add RDFa markup to [KML](https://en.wikipedia.org/wiki/Keyhole_Markup_Language). For example, [this KML file](http://dstl.github.io/muc3/kml/velez.kml) has a guess at the coordinates of where Senator Velez was kidnapped (as described in [TST1-MUC3-0080](http://dstl.github.io/muc3/tst1/TST1-MUC3-0080.xhtml)). It includes RDFa markup that can be extracted, using [RDF Translator](http://rdf-translator.appspot.com/) say, to give this [result](http://rdf-translator.appspot.com/convert/rdfa/pretty-xml/http%3A%2F%2Fdstl.github.io%2Fmuc3%2Fkml%2Fvelez.kml).
 
 ## RDFa and SVG
-You can add RDFa markup to [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics). For example, this [ELN flag](http://dstl.github.io/muc3/organizations/Flag_of_ELN.svg) includes RDFa markup that can be extracted, using [RDF Translator](http://rdf-translator.appspot.com/) say, to give this [result](http://rdf-translator.appspot.com/convert/rdfa/pretty-xml/http%3A%2F%2Fdstl.github.io%2Fmuc3%2Forganizations%2FFlag_of_ELN.svg).
+You can add RDFa markup to [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics). For example, this [ELN flag](http://dstl.github.io/muc3/organizations/Flag_of_ELN.svg) includes RDFa markup that can be extracted, using [RDF Translator](http://rdf-translator.appspot.com/) say, to give this [result](http://rdf-translator.appspot.com/convert/rdfa/xml/html/http%3A%2F%2Fdstl.github.io%2Fmuc3%2Forganizations%2FFlag_of_ELN.svg).
 
 ## Notes
 * The [RDFa Core Initial Context](http://www.w3.org/2011/rdfa-context/rdfa-1.1) is a list of namespace prefixes that can be used without having to define them in your document.
