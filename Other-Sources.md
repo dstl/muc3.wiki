@@ -1,2 +1,5 @@
 ## Global Terrorism Database
-The [Global Terrorism Database (GTD)](https://www.start.umd.edu/gtd/) records terrorism events since 1970, so includes many of the events described in the corpus. See, for example, attacks attributed to the [**The Extraditables**](https://www.start.umd.edu/gtd/search/Results.aspx?search=Extraditables&sa.x=48&sa.y=15). The [GTD Cookbook](https://www.start.umd.edu/gtd/downloads/Codebook.pdf) describes the database, and has lots of interesting discussion about how the data is collected and interpreted. 
+The [Global Terrorism Database (GTD)](https://www.start.umd.edu/gtd/) records terrorism events since 1970, so includes many of the events described in the corpus. See, for example, attacks attributed to the [**The Extraditables**](https://www.start.umd.edu/gtd/search/Results.aspx?search=Extraditables&sa.x=48&sa.y=15). The [GTD Cookbook](https://www.start.umd.edu/gtd/downloads/Codebook.pdf) describes the database, and has lots of interesting discussion about how the data is collected and interpreted.
+
+## Aviation Safety Network
+The [Aviation Safety Network (ASN) database](https://aviation-safety.net/database/) records aviation "safety occurrences" that also appear in the corpus. For example, the bombing of [Avianca Flight 203](https://aviation-safety.net/database/record.php?id=19891127-0).
